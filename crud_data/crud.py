@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask,render_template,request,make_response,flash
 from flask_mysqldb import MySQL
 import json
